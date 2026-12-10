@@ -47,6 +47,8 @@ python extract_neoragex_dll_dat.py /path/to/Snk-Neo.dll -o "NeoRAGEx 5.2a (CM).d
 
 The extractor searches PE resources for a ClrMAMEPro text resource and writes it unchanged. It supports PE32 and PE32+ section/RVA mapping. It does not run the DLL, inspect or alter game ROM bytes, or convert ROMs.
 
+The static findings from a user-supplied NeoRAGEx 5.2a DLL are recorded in [docs/SNK-NEO-DLL-ANALYSIS.md](docs/SNK-NEO-DLL-ANALYSIS.md). The DLL is not included.
+
 ## Mslug investigation
 
 The included `profiles/mame-mslug.json` contains only public ROM metadata (filename, size, CRC32) sourced from the `ROM_START(mslug)` entry in MAME's `src/mame/snk/neogeo.cpp`. It contains no ROM contents.
