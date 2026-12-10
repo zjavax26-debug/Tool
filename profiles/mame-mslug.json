@@ -1,0 +1,15 @@
+{
+  "profile": "MAME Metal Slug (mslug) reference",
+  "source": "mamedev/mame, src/mame/snk/neogeo.cpp, ROM_START(mslug), inspected 2026-12-10",
+  "roms": [
+    {"name": "201-c1.c1", "size": 4194304, "crc32": "72813676"},
+    {"name": "201-c2.c2", "size": 4194304, "crc32": "96f62574"},
+    {"name": "201-c3.c3", "size": 4194304, "crc32": "5121456a"},
+    {"name": "201-c4.c4", "size": 4194304, "crc32": "f4ad59a3"},
+    {"name": "201-m1.m1", "size": 131072, "crc32": "c28b3253"},
+    {"name": "201-p1.p1", "size": 2097152, "crc32": "08d8daa5"},
+    {"name": "201-s1.s1", "size": 131072, "crc32": "2f55958d"},
+    {"name": "201-v1.v1", "size": 4194304, "crc32": "23d22ed1"},
+    {"name": "201-v2.v2", "size": 4194304, "crc32": "472cf9db"}
+  ]
+}
