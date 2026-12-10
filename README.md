@@ -37,6 +37,16 @@ Machine-readable output:
 python rom_audit.py /path/to/mslug.zip --dat game.dat --set mslug --profile profiles/mame-mslug.json --json
 ```
 
+## Extract the NeoRAGEx 5.2a DAT embedded in its DLL
+
+Some NeoRAGEx builds embed their ClrMAMEPro DAT as a PE resource. This utility extracts that metadata without loading or executing the DLL:
+
+```bash
+python extract_neoragex_dll_dat.py /path/to/Snk-Neo.dll -o "NeoRAGEx 5.2a (CM).dat"
+```
+
+The extractor searches PE resources for a ClrMAMEPro text resource and writes it unchanged. It supports PE32 and PE32+ section/RVA mapping. It does not run the DLL, inspect or alter game ROM bytes, or convert ROMs.
+
 ## Mslug investigation
 
 The included `profiles/mame-mslug.json` contains only public ROM metadata (filename, size, CRC32) sourced from the `ROM_START(mslug)` entry in MAME's `src/mame/snk/neogeo.cpp`. It contains no ROM contents.
